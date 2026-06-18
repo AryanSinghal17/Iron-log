@@ -1,0 +1,249 @@
+{
+  "users": [
+    {
+      "_id": "local_k5nu22qxt",
+      "calorieTarget": 2500,
+      "proteinTarget": 150,
+      "weightTarget": 80,
+      "weightUnit": "kg",
+      "username": "kjb",
+      "email": "wselvknb@gmail.com",
+      "password": "$2a$10$xFTRmHUsDqYz57dOYaVFYe0zDI5EMVfPAb/2zYUoS.DOqWSDpB/fq",
+      "createdAt": "2026-06-18T10:40:41.754Z"
+    }
+  ],
+  "workouts": [],
+  "splits": [
+    {
+      "_id": "local_4p1a8qma7",
+      "days": [
+        {
+          "name": "Chest + Triceps",
+          "exercises": [
+            "Bench Press",
+            "Incline Dumbbell Press",
+            "Tricep Pushdown"
+          ]
+        },
+        {
+          "name": "Back + Biceps",
+          "exercises": [
+            "Deadlift",
+            "Barbell Row",
+            "Dumbbell Bicep Curl"
+          ]
+        },
+        {
+          "name": "Shoulders + Traps",
+          "exercises": [
+            "Military Press",
+            "Lateral Raise"
+          ]
+        },
+        {
+          "name": "Legs",
+          "exercises": [
+            "Barbell Squat",
+            "Leg Press"
+          ]
+        },
+        {
+          "name": "Repeat Cycle",
+          "exercises": [
+            "Treadmill Run"
+          ]
+        },
+        {
+          "name": "Sunday Rest",
+          "exercises": []
+        }
+      ],
+      "userId": "local_k5nu22qxt",
+      "createdAt": "2026-06-18T10:40:41.756Z"
+    }
+  ],
+  "bodyMetrics": [],
+  "nutritionLogs": [],
+  "progressPhotos": [],
+  "exercises": [
+    {
+      "_id": "e1",
+      "userId": null,
+      "name": "Bench Press",
+      "category": "Chest",
+      "muscleWorked": "Pectorals, Triceps, Shoulders",
+      "instructions": [
+        "Lie flat on the bench.",
+        "Grip the bar wider than shoulder width.",
+        "Lower the bar to your chest.",
+        "Press the bar back up lock out."
+      ],
+      "notes": "Keep feet flat on the floor.",
+      "videoLink": "https://www.youtube.com/watch?v=rT7DgCr-3pg"
+    },
+    {
+      "_id": "e2",
+      "userId": null,
+      "name": "Incline Dumbbell Press",
+      "category": "Chest",
+      "muscleWorked": "Upper Chest, Shoulders, Triceps",
+      "instructions": [
+        "Sit on an incline bench.",
+        "Hold dumbbells at shoulder height.",
+        "Press dumbbells straight up.",
+        "Lower under control."
+      ],
+      "notes": "30-45 degree incline.",
+      "videoLink": "https://www.youtube.com/watch?v=8iPuoV8FclY"
+    },
+    {
+      "_id": "e3",
+      "userId": null,
+      "name": "Deadlift",
+      "category": "Back",
+      "muscleWorked": "Erector Spinae, Glutes, Hamstrings, Traps",
+      "instructions": [
+        "Stand with feet hip-width apart.",
+        "Bend at hips and knees, grab bar.",
+        "Keep back straight, drive chest up.",
+        "Stand up by driving legs down and extending hips."
+      ],
+      "notes": "Keep the bar close to your body.",
+      "videoLink": "https://www.youtube.com/watch?v=op9kVnSso6Q"
+    },
+    {
+      "_id": "e4",
+      "userId": null,
+      "name": "Barbell Row",
+      "category": "Back",
+      "muscleWorked": "Lats, Rhomboids, Rear Delts, Biceps",
+      "instructions": [
+        "Hinge at hips with straight back.",
+        "Pull bar towards lower ribcage.",
+        "Squeeze shoulder blades.",
+        "Slowly lower bar."
+      ],
+      "notes": "Yates row uses an underhand grip.",
+      "videoLink": "https://www.youtube.com/watch?v=G8l_8chR5BE"
+    },
+    {
+      "_id": "e5",
+      "userId": null,
+      "name": "Military Press",
+      "category": "Shoulders",
+      "muscleWorked": "Anterior Deltoids, Triceps",
+      "instructions": [
+        "Stand with barbell at collarbone.",
+        "Press bar overhead until arms lock.",
+        "Keep core tight.",
+        "Lower bar back to chest."
+      ],
+      "notes": "Strict form, no leg drive.",
+      "videoLink": "https://www.youtube.com/watch?v=2yjwXTZQDDI"
+    },
+    {
+      "_id": "e6",
+      "userId": null,
+      "name": "Lateral Raise",
+      "category": "Shoulders",
+      "muscleWorked": "Lateral Deltoids",
+      "instructions": [
+        "Stand holding dumbbells at sides.",
+        "Raise arms outwards, slight elbow bend.",
+        "Raise until horizontal.",
+        "Slowly lower."
+      ],
+      "notes": "Lead with your elbows.",
+      "videoLink": "https://www.youtube.com/watch?v=3VcKaX_yPUQ"
+    },
+    {
+      "_id": "e7",
+      "userId": null,
+      "name": "Barbell Squat",
+      "category": "Legs",
+      "muscleWorked": "Quadriceps, Glutes, Hamstrings",
+      "instructions": [
+        "Rest bar on upper back.",
+        "Step back, feet shoulder-width.",
+        "Squat down by hinging hips and knees.",
+        "Drive up through heels."
+      ],
+      "notes": "Squat to parallel or below.",
+      "videoLink": "https://www.youtube.com/watch?v=U1wOPgJIO6s"
+    },
+    {
+      "_id": "e8",
+      "userId": null,
+      "name": "Leg Press",
+      "category": "Legs",
+      "muscleWorked": "Quadriceps, Hamstrings, Glutes",
+      "instructions": [
+        "Sit in press machine, feet on sled.",
+        "Unlock safety handles.",
+        "Lower sled towards chest.",
+        "Press sled back up."
+      ],
+      "notes": "Do not lock knees at the top.",
+      "videoLink": "https://www.youtube.com/watch?v=qD9PJKuJzSM"
+    },
+    {
+      "_id": "e9",
+      "userId": null,
+      "name": "Dumbbell Bicep Curl",
+      "category": "Biceps",
+      "muscleWorked": "Biceps Brachii",
+      "instructions": [
+        "Stand holding dumbbells, palms forward.",
+        "Curl weight up, rotating palms.",
+        "Squeeze biceps.",
+        "Lower under control."
+      ],
+      "notes": "Keep elbows tucked.",
+      "videoLink": "https://www.youtube.com/watch?v=ykJmrZ5v0Oo"
+    },
+    {
+      "_id": "e10",
+      "userId": null,
+      "name": "Tricep Pushdown",
+      "category": "Triceps",
+      "muscleWorked": "Triceps Brachii",
+      "instructions": [
+        "Stand in front of cable stack.",
+        "Grip bar/rope at chest height.",
+        "Push bar down extending arms.",
+        "Squeeze triceps at bottom."
+      ],
+      "notes": "Keep upper arms stationary.",
+      "videoLink": "https://www.youtube.com/watch?v=2-LAMcpzODU"
+    },
+    {
+      "_id": "e11",
+      "userId": null,
+      "name": "Cable Crunch",
+      "category": "Abs",
+      "muscleWorked": "Rectus Abdominis",
+      "instructions": [
+        "Kneel below cable pulley.",
+        "Hold rope attachment behind neck.",
+        "Flex spine, pulling elbows to thighs.",
+        "Squeeze abs, return slowly."
+      ],
+      "notes": "Don't pull with your arms, crunch with abs.",
+      "videoLink": "https://www.youtube.com/watch?v=2fEXP0k225c"
+    },
+    {
+      "_id": "e12",
+      "userId": null,
+      "name": "Treadmill Run",
+      "category": "Cardio",
+      "muscleWorked": "Cardiovascular System",
+      "instructions": [
+        "Start treadmill at slow pace.",
+        "Adjust speed and incline as needed.",
+        "Run/walk for desired duration."
+      ],
+      "notes": "Great for warm up or fat burn.",
+      "videoLink": ""
+    }
+  ]
+}

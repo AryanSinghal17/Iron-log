@@ -1,0 +1,31 @@
+# THE IRON LOG Development Tasks
+
+- `[x]` Project Setup
+  - `[x]` Initialize `iron-log` main folder
+  - `[x]` Setup Express backend (`iron-log/backend`) with dependencies
+  - `[x]` Setup Vite + React + TS frontend (`iron-log/frontend`) with dependencies
+  - `[x]` Configure Tailwind CSS and custom fonts (Oswald/Bebas Neue)
+- `[x]` Backend Development
+  - `[x]` Implement DB adapter (Mongoose/MongoDB + local JSON Database fallback)
+  - `[x]` Create Auth controllers & middleware (JWT, hashing, registration, login)
+  - `[x]` Create split management endpoints (custom splits, default splits)
+  - `[x]` Create workout tracker endpoints (save logs, get history, PR check)
+  - `[x]` Create metrics, nutrition, and photo endpoints
+- `[x]` Frontend Development
+  - `[x]` Setup Redux Toolkit store (auth, split, workout, nutrition, metrics, active workout)
+  - `[x]` Implement custom UI components (metallic cards, magazine panels, timers)
+  - `[x]` Implement Hero / Authentication page
+  - `[x]` Implement Dashboard & Motivation carousel
+  - `[x]` Implement Split Builder & Exercise selector (Up/Down order buttons)
+  - `[x]` Implement Active Workout Tracker (Set checking, rest timer, active workout timer)
+  - `[x]` Implement Analytics, Progress Charts, and PR badges panel
+  - `[x]` Implement Nutrition & Water logging panel
+  - `[x]` Implement Body Metrics & Progress Photos (split slider compare)
+  - `[x]` Implement Exercise Library & Calendar History
+  - `[x]` Implement PDF workout history export & chart-to-image export
+  - `[x]` Implement Offline caching support (localStorage fallback)
+- `[x]` Verification and Polish
+  - `[x]` Run builds and check compiler/lint errors
+  - `[x]` Test local JSON database CRUD operations
+  - `[x]` Verify responsiveness on mobile sizes
+  - `[x]` Write `walkthrough.md` report
